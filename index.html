@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>On Voit Tout Journalists ApS</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: #0d0d0d;
+    color: #e6e6e6;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 80px 20px;
+}
+header img {
+    width: 160px;
+    margin-bottom: 20px;
+}
+h1 {
+    font-size: 3rem;
+    margin: 0;
+}
+.tagline {
+    color: #b3b3b3;
+    font-size: 1.2rem;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+h2 {
+    font-size: 2rem;
+    border-left: 4px solid #444;
+    padding-left: 10px;
+    margin-bottom: 20px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+.block {
+    background: #1a1a1a;
+    padding: 20px;
+    border: 1px solid #333;
+    border-radius: 6px;
+}
+
+/* IMAGES */
+.block img {
+    width: 100%;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+/* CONTACT FORM */
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    background: #111;
+    border: 1px solid #333;
+    color: #fff;
+    margin-bottom: 15px;
+}
+form button {
+    padding: 10px 20px;
+    background: #444;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <img src="logo.png" alt="On Voit Tout Logo">
+    <h1>On Voit Tout Journalists ApS</h1>
+    <p class="tagline">Journalistik med dybde, perspektiv og integritet.</p>
+</header>
+
+<section id="about">
+<h2>Om os</h2>
+<p>
+On Voit Tout Journalists ApS arbejder med dybdegående, uafhængig journalistik på tværs af kultur, samfund og retspraksis.  
+Vi kombinerer klassisk research med moderne fortælleformer og leverer journalistisk indhold, der er grundigt, nuanceret og veldokumenteret.
+</p>
+</section>
+
+<section id="theatre">
+<h2>Teater & Scenekunst</h2>
+<div class="grid">
+    <div class="block">
+        <img src="images/theatre.jpg" alt="Teater">
+        <p>Vi dækker teatermiljøet med fokus på kunstneriske processer, forestillinger og kulturens udvikling.</p>
+    </div>
+</div>
+</section>
+
+<section id="film">
+<h2>Film & Visuel Fortælling</h2>
+<div class="grid">
+    <div class="block">
+        <img src="images/film.jpg" alt="Film">
+        <p>Vi analyserer film, instruktører, produktioner og tendenser i både dansk og international filmkultur.</p>
+    </div>
+</div>
+</section>
+
+<section id="travel">
+<h2>Rejsejournalistik</h2>
+<div class="grid">
+    <div class="block">
+        <img src="images/travel.jpg" alt="Rejse">
+        <p>Vi producerer fortællinger fra hele verden med vægt på kulturmøder, lokalhistorie og menneskelige perspektiver.</p>
+    </div>
+</div>
+</section>
+
+<section id="law">
+<h2>Retspraksis & Samfund</h2>
+<div class="grid">
+    <div class="block">
+        <img src="images/law.jpg" alt="Retspraksis">
+        <p>Vi formidler komplekse juridiske problemstillinger og retssager på en måde, der er tilgængelig, præcis og faktabaseret.</p>
+    </div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Kontakt</h2>
+<form action="mailto:kontakt@onvoittout.dk" method="post" enctype="text/plain">
+    <label>Navn</label>
+    <input type="text" name="navn" required>
+
+    <label>Email</label>
+    <input type="email" name="email" required>
+
+    <label>Besked</label>
+    <textarea name="besked" rows="5" required></textarea>
+
+    <button type="submit">Send</button>
+</form>
+</section>
+
+<footer>
+<p>© 2026 On Voit Tout Journalists ApS</p>
+</footer>
+
+</body>
+</html>
